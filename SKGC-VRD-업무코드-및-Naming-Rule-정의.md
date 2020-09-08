@@ -1,7 +1,7 @@
 # 업무별 코드 정의
 ![SKGC-VRD_업무코드](https://user-images.githubusercontent.com/69924355/92468659-78e5a000-f20e-11ea-84ac-41fc7082f4fa.png)
 # Frontend 소스 파일
-## Vue
+## Views
 * [업무분류영문명/업무영문명/] 폴더를 생성하고 그 하위 파일명은 full name으로 정의한다.
 * 화면 URI와 일치
 * _ex. views/support/faq/list.vue_
