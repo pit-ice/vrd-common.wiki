@@ -13,7 +13,7 @@
 * _ex. store/api/faq.service.js_
 ## Store / modules
 * [업무분류영문명]으로 폴더를 생성하고 그 하위에 파일명은 full name으로 정의한다.
-* _ex. store/modules/support/auth/index.js
+* _ex. store/modules/support/auth/index.js_
 # Backend 소스 파일
 ## Java Package
 * com.skgc.vrd.[업무분류영문명] 으로 정의한다.
