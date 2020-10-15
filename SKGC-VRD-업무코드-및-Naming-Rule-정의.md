@@ -45,11 +45,10 @@ Private Virtual R&D Lab | PV | pvrdlab |  |  | Virtual R&D Lab
  |  |  |  | Data 관리 | data | Data Management
  |  |  |  | 학습모델 관리 | model | Learning Model
  |  |  |  | 모델 시뮬레이션 | simulator | Model Simulation
-R&D Note | RN | rndnote |  |  | 
+R&D Note | RN | rndnote |  |  | R&D Note
  |  |  |  | Project 생성 | projgen | Project Generation
  |  |  |  | Project 관리 | projmng | Project Management
 
-![SKGC-VRD_업무코드](https://user-images.githubusercontent.com/69924355/92468659-78e5a000-f20e-11ea-84ac-41fc7082f4fa.png)
 # Frontend 소스 파일
 ## Views
 * [업무분류영문명/업무영문명/] 폴더를 생성하고 그 하위 파일명은 full name으로 정의한다.
