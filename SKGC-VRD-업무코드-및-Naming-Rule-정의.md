@@ -2,8 +2,8 @@
 업무분류 | 업무분류코드 | 업무분류 영문명 | 업무명 | 업무 영문명 | 업무 Full Name
 ---|---|---|---|---|---
 공통 업무 | CM | common |  |  | Common
- |  |  | 메뉴 | menu | Menu
- |  |  | 권한 | role | Role
+  |  |  | 메뉴 | menu | Menu
+ |  |  |  | 권한 | role | Role
  |  |  | 코드 | code | Code
  |  |  | 로그인 | login | Login
 회원 | MB | member |  |  | Member
