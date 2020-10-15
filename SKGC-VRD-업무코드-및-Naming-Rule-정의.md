@@ -2,52 +2,52 @@
 업무분류 | 업무분류코드 | 업무분류 영문명 | 업무명 | 업무 영문명 | 업무 Full Name
 ---|---|---|---|---|---
 공통 업무 | CM | common |  |  | Common
-  |  |  | 메뉴 | menu | Menu
+ |  |  |  | 메뉴 | menu | Menu
  |  |  |  | 권한 | role | Role
- |  |  | 코드 | code | Code
- |  |  | 로그인 | login | Login
+ |  |  |  | 코드 | code | Code
+ |  |  |  | 로그인 | login | Login
 회원 | MB | member |  |  | Member
- |  |  | 회원가입 | register | Register
- |  |  | 나의 정보 | myinfo | My Information
- |  |  | 기술지원내역 | support | Support
- |  |  | 문의내역 | qna | Q&A
- |  |  | 참여정보 | join | Join
+ |  |  |  | 회원가입 | register | Register
+ |  |  |  | 나의 정보 | myinfo | My Information
+ |  |  |  | 기술지원내역 | support | Support
+ |  |  |  | 문의내역 | qna | Q&A
+ |  |  |  | 참여정보 | join | Join
 소개 | IN | introduce |  |  | Introduce
- |  |  | SKGC SV | sv | Social Value
- |  |  | SKGC R&D | rnd | R&D
- |  |  | 파트너사 | partner | Partner
+ |  |  |  | SKGC SV | sv | Social Value
+ |  |  |  | SKGC R&D | rnd | R&D
+ |  |  |  | 파트너사 | partner | Partner
 제품 | PD | product |  |  | Product
- |  |  | 제품 검색 | search | Product Search
- |  |  | 오토소재 PP / POE | material | Auto PP / POE
+ |  |  |  | 제품 검색 | search | Product Search
+ |  |  |  | 오토소재 PP / POE | material | Auto PP / POE
 Auto Info Center | AT | autoic |  |  | Auto Information Center
- |  |  | Auto산업 업체 정보 | company | Auto Industry Company
+ |  |  |  | Auto산업 업체 정보 | company | Auto Industry Company
 고객지원 | SP | support |  |  | (Customer) Support
- |  |  | 공지사항 | notice | Notice
- |  |  | FAQ | faq | FAQ
- |  |  | Q&A | qna | Q&A
- |  |  | 제품 Trouble Shooting | trbshoot | Product Trouble Shooting
+ |  |  |  | 공지사항 | notice | Notice
+ |  |  |  | FAQ | faq | FAQ
+ |  |  |  | Q&A | qna | Q&A
+ |  |  |  | 제품 Trouble Shooting | trbshoot | Product Trouble Shooting
 Virtual R&D Lab | VR | vrdlab |  |  | Virtual R&D Lab
- |  |  | V R&D Lab 소개 | introduce | V R&D Lab Introduce
- |  |  | V R&D Lab 실행 | execution | V R&D Lab Execution
- |  |  | 개발 참여 정보 | devjoin | Development Join
- |  |  | V R&D Lab 관리자 모드 | admin | V R&D Lab Administrator
+ |  |  |  | V R&D Lab 소개 | introduce | V R&D Lab Introduce
+ |  |  |  | V R&D Lab 실행 | execution | V R&D Lab Execution
+ |  |  |  | 개발 참여 정보 | devjoin | Development Join
+ |  |  |  | V R&D Lab 관리자 모드 | admin | V R&D Lab Administrator
 Admin | AD | admin |  |  | Administrator
- |  |  | 기업 관리 | company | Company
- |  |  | 가입자 관리 | member | Member
- |  |  | 모델 관리 | model | Model
- |  |  | 소재종류 관리 | material | Material Kind
- |  |  | 소재사 관리 | mtrcomp | Material Company
- |  |  | 소재 제품 관리 | product | Product
- |  |  | 물성 종류 관리 | property | Property Kind
- |  |  | 컨텐츠 관리 | content | Contents
+ |  |  |  | 기업 관리 | company | Company
+ |  |  |  | 가입자 관리 | member | Member
+ |  |  |  | 모델 관리 | model | Model
+ |  |  |  | 소재종류 관리 | material | Material Kind
+ |  |  |  | 소재사 관리 | mtrcomp | Material Company
+ |  |  |  | 소재 제품 관리 | product | Product
+ |  |  |  | 물성 종류 관리 | property | Property Kind
+ |  |  |  | 컨텐츠 관리 | content | Contents
 Private Virtual R&D Lab | PV | pvrdlab |  |  | Virtual R&D Lab
- |  |  | 튜토리얼 | tutorial | Tutorial
- |  |  | Data 관리 | data | Data Management
- |  |  | 학습모델 관리 | model | Learning Model
- |  |  | 모델 시뮬레이션 | simulator | Model Simulation
+ |  |  |  | 튜토리얼 | tutorial | Tutorial
+ |  |  |  | Data 관리 | data | Data Management
+ |  |  |  | 학습모델 관리 | model | Learning Model
+ |  |  |  | 모델 시뮬레이션 | simulator | Model Simulation
 R&D Note | RN | rndnote |  |  | 
- |  |  | Project 생성 | projgen | Project Generation
- |  |  | Project 관리 | projmng | Project Management
+ |  |  |  | Project 생성 | projgen | Project Generation
+ |  |  |  | Project 관리 | projmng | Project Management
 
 ![SKGC-VRD_업무코드](https://user-images.githubusercontent.com/69924355/92468659-78e5a000-f20e-11ea-84ac-41fc7082f4fa.png)
 # Frontend 소스 파일
